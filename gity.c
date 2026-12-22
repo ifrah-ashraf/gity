@@ -3,6 +3,7 @@
 
 // generate hash
 void hashContent(char *str){
+    // write the hash function to generate SHA 1 hash
     
 }
 
@@ -17,8 +18,8 @@ void readFile(char *filepath)
         return ;
     }
     // read the content line by line
-    char buffer[1];
-    while (fgets(buffer, 1, res) != NULL)
+    char buffer[256];
+    while (fgets(buffer, 256, res) != NULL)
     {
         printf("%s", buffer);
     }
